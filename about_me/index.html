@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me — Gokul Sirvi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#5300B7',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D28D9',
+        'light-on-primary-container': '#DAC5FF',
+        'light-secondary': '#006C4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#82F5C1',
+        'light-on-secondary-container': '#00714E',
+        'light-tertiary': '#6B3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F4200',
+        'light-on-tertiary-container': '#FFC19E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#1D1A24',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#DFD7E5',
+        'light-surface-bright': '#FEF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FF',
+        'light-surface-container': '#F3EBF9',
+        'light-surface-container-high': '#EDE5F3',
+        'light-surface-container-highest': '#E8E0EE',
+        'light-on-surface': '#1D1A24',
+        'light-surface-variant': '#E9DFF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7486',
+        'light-outline-variant': '#CCC3D7',
+        'light-inverse-surface': '#332F39',
+        'light-inverse-on-surface': '#F6EEFC',
+        'light-inverse-primary': '#D3BBFF',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#6D28D9',
+        'dark-on-primary-container': '#DAC5FF',
+        'dark-secondary': '#68DBA9',
+        'dark-on-secondary': '#003825',
+        'dark-secondary-container': '#25A475',
+        'dark-on-secondary-container': '#002114',
+        'dark-tertiary': '#FFB68B',
+        'dark-on-tertiary': '#522300',
+        'dark-tertiary-container': '#8F4200',
+        'dark-on-tertiary-container': '#FFC19E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121B',
+        'dark-on-background': '#E8E0EE',
+        'dark-surface': '#15121B',
+        'dark-surface-dim': '#15121B',
+        'dark-surface-bright': '#3C3742',
+        'dark-surface-container-lowest': '#100D16',
+        'dark-surface-container-low': '#1D1A24',
+        'dark-surface-container': '#221E28',
+        'dark-surface-container-high': '#2C2833',
+        'dark-surface-container-highest': '#37333E',
+        'dark-on-surface': '#E8E0EE',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D7',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E8E0EE',
+        'dark-inverse-on-surface': '#332F39',
+        'dark-inverse-primary': '#7331DF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/index.html" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary font-headline text-label-lg">GS</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gokul Sirvi</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-gutter-xs">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../projects_gallery/index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-gutter-xs">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-gutter-xs">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;contact&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="hidden sm:inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md whitespace-nowrap shrink-0 transition-colors duration-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span data-design-text-token="label-md">Open to Internships</span>
+          </button>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" hidden aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../home/index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs">Home</a>
+          <a href="../projects_gallery/index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs">Projects</a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-light-primary py-gutter-xs">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main About Content -->
+    <main id="top" class="flex-1 max-w-[1280px] w-full mx-auto px-gutter-lg md:px-page-margin py-gutter-xl md:py-section flex flex-col gap-section">
+
+      <!-- Asymmetric Editorial Hero -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section items-start lg:items-center border-b border-light-outline-variant pb-section">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">ABOUT · BADNAWAR, MADHYA PRADESH</span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">AI &amp; Data Science undergraduate building predictive systems.</h1>
+
+          <div class="flex flex-col gap-gutter-md max-w-prose">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">I am Gokul Sirvi, a B.Tech Computer Science &amp; Engineering student specializing in Artificial Intelligence and Data Science at Parul University (8.6 CGPA).</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">I work with Python, Java, machine learning, and data science libraries—covering supervised and unsupervised learning, deep learning fundamentals, neural network architectures, data preprocessing, model evaluation, and core CS concepts like DSA and DBMS.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;contact&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+              <span data-design-text-token="label-lg">Get in touch</span>
+            </button>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#education" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">View education</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="lg:col-span-5 flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+          <div class="overflow-hidden rounded-md bg-light-surface-container aspect-[4/3]">
+            <img src="images/image_1.png" alt="Portrait of Gokul Sirvi" class="w-full h-full object-cover">
+          </div>
+          <figcaption class="flex items-center justify-between px-gutter-xs pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">BADNAWAR, MP · INDIA</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">HINDI · ENGLISH</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Education Timeline -->
+      <section id="education" class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Education</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">ACADEMICS</span>
+        </div>
+
+        <div class="flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant divide-y divide-light-outline-variant">
+          <div class="p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <span data-design-text-token="label-sm" class="md:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">AUG 2024 — 2028</span>
+            <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Parul University · B.Tech CSE (AI &amp; Data Science)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">3rd Year, 6th Semester · Coursework in Machine Learning, Deep Learning, DSA, OOP, DBMS, OS, and Computer Networks.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="md:col-span-3 md:text-right font-label text-label-sm text-light-primary tabular-nums">CGPA: 8.6 / 10</span>
+          </div>
+
+          <div class="p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <span data-design-text-token="label-sm" class="md:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">HIGHER SECONDARY</span>
+            <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Class 12th · MP Board</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Senior secondary studies in Science &amp; Mathematics.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="md:col-span-3 md:text-right font-label text-label-sm text-light-on-surface-variant tabular-nums">89.6%</span>
+          </div>
+
+          <div class="p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <span data-design-text-token="label-sm" class="md:col-span-3 font-label text-label-sm text-light-on-surface-variant tabular-nums">SECONDARY</span>
+            <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Class 10th · MP Board</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Secondary school foundation in mathematics and sciences.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="md:col-span-3 md:text-right font-label text-label-sm text-light-on-surface-variant tabular-nums">90.8%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills (2-column structured grid) -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+        <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">AI, ML &amp; Data Science</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">01</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Regression, classification, clustering (PCA, DBSCAN), ensemble methods (Bagging, Boosting), neural networks (ANN, CNN, RNN, LSTM, Transformers), and Agentic AI fundamentals.</p>
+          </div>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">Scikit-learn</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">NumPy &amp; Pandas</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">Matplotlib &amp; Seaborn</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">Deep Learning</span>
+          </div>
+        </article>
+
+        <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Programming, CS &amp; Tools</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">02</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Strong foundation in DSA, OOP, DBMS, Operating Systems, Computer Networks, and COA, paired with relational &amp; NoSQL databases.</p>
+          </div>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">Python · Java · C</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">HTML · CSS · JS</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">MySQL · MongoDB</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">Git · Jupyter</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Bottom Inquiry Strip -->
+      <section id="contact">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs max-w-xl">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">OPEN TO INTERNSHIPS &amp; ENTRY-LEVEL ROLES</p>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Let’s connect on AI, Data Science, or Software roles.</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Badnawar, Madhya Pradesh · +91 8839118473 · Ready to contribute to engineering and ML teams.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="mailto:gokulsirvi6@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">gokulsirvi6@gmail.com</span>
+            </a>
+            <a href="https://github.com/Gokulsirvi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-variant">
+              <span data-design-text-token="label-lg">GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/gokul-sirvi-929a17361" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-variant">
+              <span data-design-text-token="label-lg">LinkedIn</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer Shell -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">© 2026 GOKUL SIRVI · BADNAWAR, INDIA</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../home/index.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Home</a>
+          <a href="../projects_gallery/index.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Projects</a>
+          <a href="#top" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">About</a>
+          <a href="#contact" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
